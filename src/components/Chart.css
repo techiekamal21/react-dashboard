@@ -1,0 +1,124 @@
+.chart-container {
+  height: 100%;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.chart-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.chart-controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.tab-buttons,
+.chart-type-buttons {
+  display: flex;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.tab-btn,
+.type-btn {
+  padding: 8px 16px;
+  border: none;
+  background: none;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: capitalize;
+}
+
+.tab-btn:hover,
+.type-btn:hover {
+  color: #334155;
+}
+
+.tab-btn.active,
+.type-btn.active {
+  background-color: white;
+  color: #3b82f6;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chart-wrapper {
+  position: relative;
+}
+
+.custom-tooltip {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tooltip-label {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.tooltip-value {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .chart-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .chart-controls {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  
+  .tab-buttons,
+  .chart-type-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .tab-btn,
+  .type-btn {
+    flex: 1;
+    text-align: center;
+  }
+  
+  .chart-wrapper {
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-header h3 {
+    font-size: 18px;
+  }
+  
+  .tab-btn,
+  .type-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
