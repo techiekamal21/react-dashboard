@@ -28,7 +28,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
-  "homepage": "https://yourusername.github.io/react-dashboard",
+  "homepage": "https://yourgithubusername.github.io/react-dashboard",
   "eslintConfig": {
     "extends": [
       "react-app",
