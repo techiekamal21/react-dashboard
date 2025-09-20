@@ -160,5 +160,3 @@ npm run build
 5. Submit a pull request
 
 ## License
-
-This project is licensed under the MIT License.
